@@ -1,0 +1,25 @@
+{
+  "name": "chai_code_typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev" : "npx ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rohan-Giri-Dev/chai_code-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Rohan-Giri-Dev/chai_code-typescript/issues"
+  },
+  "homepage": "https://github.com/Rohan-Giri-Dev/chai_code-typescript#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
